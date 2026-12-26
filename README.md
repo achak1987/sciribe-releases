@@ -5,7 +5,7 @@
 <p align="center">A desktop editor for scientific papers, with an AI assistant built in.<br>
 Write in a Word-like view, see the PDF as your journal's template lays it out, and keep every AI suggestion as a tracked change.</p>
 
-<p align="center"><b>Version 0.1.0 · test version · free</b></p>
+<p align="center"><b>Version 0.1.1 (Windows), 0.1.0 (Mac) · test version · free</b></p>
 
 ## Download
 
@@ -13,7 +13,7 @@ Write in a Word-like view, see the PDF as your journal's template lays it out, a
 |---|---|
 | Mac with Apple Silicon (M1 or later) | [**Sciribe-0.1.0-mac-apple-silicon.dmg**](https://github.com/achak1987/sciribe-releases/releases/download/v0.1.0/Sciribe-0.1.0-mac-apple-silicon.dmg) |
 | Mac with an Intel processor | [**Sciribe-0.1.0-mac-intel.dmg**](https://github.com/achak1987/sciribe-releases/releases/download/v0.1.0/Sciribe-0.1.0-mac-intel.dmg) |
-| Windows 10 or 11 (64-bit) | [**Sciribe-0.1.0-windows-setup.exe**](https://github.com/achak1987/sciribe-releases/releases/download/v0.1.0/Sciribe-0.1.0-windows-setup.exe) |
+| Windows 10 or 11 (64-bit) | [**Sciribe-0.1.1-windows-setup.exe**](https://github.com/achak1987/sciribe-releases/releases/download/v0.1.1/Sciribe-0.1.1-windows-setup.exe) |
 
 Not sure which Mac you have? Apple menu → About This Mac: "Chip: Apple M…" is Apple Silicon, "Processor: Intel…" is Intel. Sciribe needs macOS 13 (Ventura) or later.
 
@@ -30,7 +30,7 @@ This test version isn't signed with an Apple or Microsoft certificate yet, so yo
 4. From then on Sciribe opens normally.
 
 **Windows**
-1. Run `Sciribe-0.1.0-windows-setup.exe`.
+1. Run `Sciribe-0.1.1-windows-setup.exe`. (Installing it over an earlier version keeps your papers and settings.)
 2. If Windows shows "Windows protected your PC", click **More info → Run anyway**.
 3. Follow the installer. It needs no administrator rights and puts Sciribe in the Start menu.
 
